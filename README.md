@@ -54,7 +54,7 @@
     
     AmneziaWG (VDS) — установка зависимостей и модуля ядра.
     Работает автономно на чистой машине:
-    curl -fsSL <url>/setup.sh -o setup.sh && bash setup.sh -y
+    curl -fsSL https://github.com/vados-dev/amneziawg-linux-kernel-module-vds/raw/refs/heads/master/scripts/setup.sh -o setup.sh && bash setup.sh -y [-t v<версия>-vds]
   
     Режимы:
       (без флагов)   зависимости + модуль из готового пакета (копр/репозиторий)
